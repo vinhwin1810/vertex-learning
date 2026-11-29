@@ -1,4 +1,4 @@
-import type { ComponentPropsWithoutRef, ReactNode } from "react";
+import type { ComponentPropsWithRef, ComponentPropsWithoutRef, ReactNode } from "react";
 import { Icon } from "./icon";
 import "./vertex.css";
 
@@ -9,7 +9,7 @@ export function Button({ variant = "primary", className, type = "button", ...pro
   return <button {...props} type={type} data-variant={variant} className={`vertex-button ${className ?? ""}`} />;
 }
 
-export function SearchField({ id, className, ...props }: ComponentPropsWithoutRef<"input">) {
+export function SearchField({ id, className, ...props }: ComponentPropsWithRef<"input">) {
   return (
     <div className={`vertex-field vertex-search ${className ?? ""}`}>
       <Icon name="search" />
@@ -76,8 +76,8 @@ export function Breadcrumbs({ items }: { items: { label: string; href?: string }
 type CardProps = { title: string; description: string };
 type ResultCardProps = CardProps & { kind: "video" | "lesson"; details: ReactNode; href: string; action: string };
 
-export function CourseCard({ title, description, mark, level, duration, modules }: CardProps & {
-  mark: ReactNode; level: string; duration: string; modules: number;
+export function CourseCard({ title, description, mark, level, duration, modules, moduleIcon = "folder" }: CardProps & {
+  mark: ReactNode; level: string; duration: string; modules: number; moduleIcon?: "file" | "folder";
 }) {
   return (
     <article className="vertex-card">
@@ -88,7 +88,7 @@ export function CourseCard({ title, description, mark, level, duration, modules 
       <p className="vertex-card-meta">
         <span><Icon name="bars" filled />{level}</span>
         <span><Icon name="clock" />{duration}</span>
-        <span><Icon name="folder" />{modules} modules</span>
+        <span><Icon name={moduleIcon} />{modules} modules</span>
       </p>
     </article>
   );

@@ -17,8 +17,8 @@ const playfair = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Vertex Design System",
-  description: "A unified design language for the Vertex learning platform.",
+  title: "Vertex",
+  description: "Find the exact lessons you need across your courses with Vertex.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
