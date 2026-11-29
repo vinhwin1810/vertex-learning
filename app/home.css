@@ -1,0 +1,473 @@
+.vertex-home {
+  --home-paper: #faf7f5;
+  --home-ink: #0d0e0f;
+  --home-muted: #505969;
+  --home-border: #efdfd6;
+  --home-accent: #c83a13;
+  --vertex-border: var(--home-border);
+  --vertex-accent: #e56642;
+  --home-gutter: clamp(10px, 2.83vw, 29px);
+  min-height: 100svh;
+  color: var(--home-ink);
+  background: repeating-linear-gradient(135deg, var(--home-paper) 0 9px, #f3ded0 9px 10px);
+}
+
+.vertex-home-frame {
+  max-width: 1320px;
+  min-height: 100svh;
+  margin-inline: max(var(--home-gutter), calc((100% - 1320px) / 2));
+  overflow: clip;
+  border-inline: 1px solid #f1e4dd;
+  background:
+    radial-gradient(ellipse at 50% 45%, #fbf8f5 0%, transparent 72%),
+    var(--home-paper);
+}
+
+.vertex-home-header {
+  min-height: 98px;
+  padding: 8px 33px 0 41px;
+  border-bottom: 1px solid #efe5df;
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 5.5vw, 56px);
+}
+
+.vertex-home-brand {
+  display: inline-flex;
+}
+
+.vertex-home-brand .vertex-wordmark {
+  gap: 9px;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.vertex-home-brand svg {
+  width: 33px;
+  height: 32px;
+}
+
+.vertex-home-nav,
+.vertex-home-account {
+  display: flex;
+  align-items: center;
+}
+
+.vertex-home-nav {
+  gap: clamp(20px, 4.1vw, 42px);
+  font-size: 16px;
+  letter-spacing: -0.035em;
+}
+
+.vertex-home-nav a:hover,
+.vertex-home-courses-heading a:hover,
+.vertex-home-search a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vertex-home-account {
+  margin-inline-start: auto;
+  gap: 18px;
+  color: #393b40;
+}
+
+.vertex-home-account svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 1.35;
+}
+
+.vertex-home-account img {
+  border-radius: 50%;
+}
+
+.vertex-home-hero {
+  padding: 67px 24px 53px;
+  border-bottom: 1px solid #f1e7e1;
+  text-align: center;
+}
+
+.vertex-home-eyebrow {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid var(--home-border);
+  border-radius: var(--radius-sm);
+  background: #f9f1eb;
+  color: var(--home-accent);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.vertex-home-hero h1,
+.vertex-home-courses h2,
+.vertex-home-courses .vertex-card h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.vertex-home-hero h1 {
+  margin: 24px auto 0;
+  font-size: clamp(38px, 6.25vw, 68px);
+  line-height: 1.16;
+}
+
+.vertex-home-hero h1 span {
+  display: block;
+}
+
+.vertex-home-intro {
+  max-width: 462px;
+  margin: 24px auto 0;
+  color: var(--home-muted);
+  font-size: 20px;
+  line-height: 1.65;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+.vertex-home-cta {
+  display: inline-flex;
+  min-height: 60px;
+  margin-top: 35px;
+  padding-inline: 21px;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border-radius: 9px;
+  background: linear-gradient(112deg, #e86644, #e76c4b 50%, #e66644);
+  box-shadow: 0 2px 5px #88412340;
+  color: white;
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+
+.vertex-home-cta:hover {
+  background: #ce502d;
+}
+
+.vertex-home-cta svg {
+  width: 26px;
+  height: 26px;
+  stroke-width: 1.5;
+}
+
+.vertex-home-search {
+  position: relative;
+  max-width: 746px;
+  margin: 42px auto 0;
+  color: #454750;
+}
+
+.vertex-home .vertex-search {
+  min-height: 86px;
+  padding: 0 22px;
+  background: #fcfbfa;
+  box-shadow: 0 1px 4px #a4532c12;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.vertex-home .vertex-search input {
+  padding-inline: 16px;
+}
+
+.vertex-home .vertex-search input::placeholder {
+  color: #757e8e;
+}
+
+.vertex-home .vertex-search kbd {
+  padding: 6px 13px;
+  border-radius: var(--radius-sm);
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.vertex-home-search button:focus-visible {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--home-paper);
+}
+
+.vertex-home-search [role="status"] p {
+  padding-top: 10px;
+  font-size: 14px;
+}
+
+.vertex-home-search [role="status"] a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vertex-home-courses,
+.vertex-home-footer p {
+  margin-inline: clamp(18px, 5.1vw, 62px);
+}
+
+.vertex-home-courses {
+  padding-top: 49px;
+  margin-inline-end: clamp(18px, 5.4vw, 65px);
+}
+
+.vertex-home-courses-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-bottom: 26px;
+}
+
+.vertex-home-courses h2 {
+  font-size: 28px;
+  line-height: 37px;
+}
+
+.vertex-home-courses-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--home-accent);
+  font-size: 15px;
+  letter-spacing: -0.025em;
+}
+
+.vertex-home-courses-heading svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.4;
+}
+
+.vertex-home-course-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.97fr) minmax(0, 1.02fr) minmax(0, 1fr);
+  gap: 15px;
+}
+
+.vertex-home-courses .vertex-card {
+  height: 100%;
+  min-height: 374px;
+  padding: 32px 17px 30px;
+  gap: 20px;
+  border-radius: 15px;
+  background: #fcfbfa;
+}
+
+.vertex-home-courses .vertex-card-header {
+  flex-direction: column;
+  gap: 25px;
+  padding-inline: 9px;
+}
+
+.vertex-home-courses .vertex-card-header img {
+  height: 74px;
+  width: auto;
+}
+
+.vertex-home-courses .vertex-card h3 {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.vertex-home-courses .vertex-card p {
+  color: var(--home-muted);
+}
+
+.vertex-home-courses .vertex-card-header p {
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 25px;
+  letter-spacing: -0.02em;
+}
+
+.vertex-home-courses .vertex-card-meta {
+  padding-top: 21px;
+  border-top: 1px solid #f1e3db;
+  font-size: 10px;
+  line-height: 18px;
+  letter-spacing: -0.035em;
+}
+
+.vertex-home-courses .vertex-card-meta svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.5;
+}
+
+.vertex-home-footer {
+  padding-top: 60px;
+}
+
+.vertex-home-footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 3vw, 30px);
+  color: #41464e;
+  text-align: center;
+  font-size: 18px;
+  line-height: 29px;
+  letter-spacing: -0.04em;
+}
+
+.vertex-home-footer p::before,
+.vertex-home-footer p::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #f0dfd6;
+}
+
+.vertex-home-footer p svg {
+  flex: none;
+  margin-inline-end: -9px;
+  color: var(--home-accent);
+  stroke-width: 1.2;
+}
+
+.vertex-home-bars {
+  display: grid;
+  grid-template-columns: 73fr 59fr 40fr 57fr 91fr 50fr 103fr 29fr 85fr 79fr 49fr 62fr 51fr 38fr 98fr;
+  align-items: end;
+  height: 189px;
+  margin-top: 30px;
+}
+
+.vertex-home-bars span {
+  height: var(--bar-height, 66%);
+  background: linear-gradient(to bottom, transparent, #ff9d7bae 48%, #ff906a40);
+}
+
+.vertex-home-bars span:nth-child(1) { --bar-height: 47%; }
+.vertex-home-bars span:nth-child(3),
+.vertex-home-bars span:nth-child(11) { --bar-height: 82%; }
+.vertex-home-bars span:nth-child(4),
+.vertex-home-bars span:nth-child(12) { --bar-height: 100%; }
+.vertex-home-bars span:nth-child(5) { --bar-height: 72%; }
+.vertex-home-bars span:nth-child(6),
+.vertex-home-bars span:nth-child(13) { --bar-height: 50%; }
+.vertex-home-bars span:nth-child(7) { --bar-height: 0%; }
+.vertex-home-bars span:nth-child(8) { --bar-height: 36%; }
+.vertex-home-bars span:nth-child(9) { --bar-height: 46%; }
+.vertex-home-bars span:nth-child(10) { --bar-height: 63%; }
+.vertex-home-bars span:nth-child(14) { --bar-height: 72%; }
+.vertex-home-bars span:nth-child(15) { --bar-height: 92%; }
+
+@media (max-width: 870px) {
+  .vertex-home-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .vertex-home-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .vertex-home-nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .vertex-home-account {
+    gap: 9px;
+  }
+
+  .vertex-home-account img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .vertex-home-account svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .vertex-home-hero {
+    padding: 43px 16px 34px;
+  }
+
+  .vertex-home-intro {
+    font-size: 16px;
+  }
+
+  .vertex-home-cta {
+    min-height: 48px;
+    margin-top: 26px;
+    font-size: 16px;
+  }
+
+  .vertex-home-search {
+    margin-top: 28px;
+  }
+
+  .vertex-home .vertex-search {
+    min-height: 58px;
+    padding-inline: 12px;
+    font-size: 15px;
+  }
+
+  .vertex-home .vertex-search input {
+    padding-inline: 8px;
+  }
+
+  .vertex-home .vertex-search kbd {
+    display: none;
+  }
+
+  .vertex-home-courses {
+    padding-top: 32px;
+  }
+
+  .vertex-home-courses h2 {
+    font-size: 24px;
+  }
+
+  .vertex-home-course-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vertex-home-courses .vertex-card {
+    min-height: 280px;
+    padding-block: 22px;
+  }
+
+  .vertex-home-courses .vertex-card-header {
+    gap: 14px;
+  }
+
+  .vertex-home-courses .vertex-card-header p {
+    margin-top: 10px;
+  }
+
+  .vertex-home-footer {
+    padding-top: 32px;
+  }
+
+  .vertex-home-footer p {
+    gap: 8px;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .vertex-home-footer p svg {
+    margin-inline-end: 0;
+    width: 18px;
+    height: 18px;
+  }
+
+  .vertex-home-bars {
+    height: 92px;
+    margin-top: 15px;
+  }
+}
