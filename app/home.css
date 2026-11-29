@@ -67,19 +67,46 @@
 }
 
 .vertex-home-account {
+  --home-avatar-size: 52px;
+  min-height: var(--home-avatar-size);
   margin-inline-start: auto;
   gap: 18px;
   color: #393b40;
 }
 
-.vertex-home-account svg {
+.vertex-home-notifications {
+  display: flex;
+}
+
+.vertex-home-notifications svg {
   width: 27px;
   height: 27px;
   stroke-width: 1.35;
 }
 
-.vertex-home-account img {
-  border-radius: 50%;
+.vertex-home-account .vertex-home-user-avatar {
+  width: var(--home-avatar-size);
+  height: var(--home-avatar-size);
+}
+
+.vertex-home-auth-button {
+  min-height: 36px;
+  padding-inline: 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.vertex-home-auth-button:hover {
+  background: #f9f1eb;
+}
+
+.vertex-home-auth-primary {
+  border-color: var(--home-border);
+  color: var(--home-accent);
 }
 
 .vertex-home-hero {
@@ -380,15 +407,11 @@
   }
 
   .vertex-home-account {
+    --home-avatar-size: 36px;
     gap: 9px;
   }
 
-  .vertex-home-account img {
-    width: 36px;
-    height: 36px;
-  }
-
-  .vertex-home-account svg {
+  .vertex-home-notifications svg {
     width: 22px;
     height: 22px;
   }

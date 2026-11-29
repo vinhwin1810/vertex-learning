@@ -1,5 +1,7 @@
+import { Show, SignInButton, SignUpButton, UserButton } from "@clerk/nextjs";
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
 import { Icon, Wordmark } from "@/components/vertex/icon";
 import { CourseCard } from "@/components/vertex/primitives";
 import { HomeSearch } from "./home-search";
@@ -45,9 +47,21 @@ export default function Home() {
             <a href="#courses">Courses</a>
             <span aria-disabled="true">My Learning</span>
           </nav>
-          <div className="vertex-home-account" aria-hidden="true">
-            <Icon name="bell" />
-            <Image src="/vertex-home/avatar.png" alt="" width={52} height={52} unoptimized />
+          <div className="vertex-home-account">
+            <span aria-hidden="true" className="vertex-home-notifications"><Icon name="bell" /></span>
+            <Suspense>
+              <Show when="signed-out">
+                <SignInButton>
+                  <button type="button" className="vertex-home-auth-button">Sign in</button>
+                </SignInButton>
+                <SignUpButton>
+                  <button type="button" className="vertex-home-auth-button vertex-home-auth-primary">Sign up</button>
+                </SignUpButton>
+              </Show>
+              <Show when="signed-in">
+                <UserButton appearance={{ elements: { userButtonAvatarBox: "vertex-home-user-avatar" } }} />
+              </Show>
+            </Suspense>
           </div>
         </header>
 
