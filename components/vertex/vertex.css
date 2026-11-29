@@ -1,0 +1,321 @@
+.vertex-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+.vertex-wordmark svg {
+  color: var(--vertex-accent);
+  flex: none;
+}
+
+.vertex-button,
+.vertex-field {
+  min-height: var(--vertex-control-height);
+  border: 1px solid var(--vertex-border);
+  border-radius: var(--radius-md);
+}
+
+.vertex-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-inline: 16px;
+  white-space: nowrap;
+  font-size: var(--text-body);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.vertex-button svg,
+.vertex-status svg,
+.vertex-breadcrumbs svg {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+}
+
+.vertex-button[data-variant="primary"] {
+  color: white;
+  background: #ce3c03;
+  border-color: transparent;
+}
+
+.vertex-button[data-variant="primary"]:is(:hover, [data-preview-hover]):enabled {
+  background: var(--vertex-accent-hover);
+}
+
+.vertex-button[data-variant="secondary"] {
+  color: var(--vertex-accent-strong);
+  border-color: var(--color-primary-400);
+}
+
+.vertex-button[data-variant="secondary"]:is(:hover, [data-preview-hover]):enabled {
+  background: var(--color-primary-100);
+}
+
+.vertex-button[data-variant="tertiary"]:is(:hover, [data-preview-hover]):enabled {
+  background: var(--color-neutral-100);
+}
+
+.vertex-button[data-variant="text"] {
+  color: var(--vertex-accent-strong);
+  border-color: transparent;
+}
+
+.vertex-button[data-variant="text"]:is(:hover, [data-preview-hover]):enabled {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vertex-button:disabled {
+  cursor: default;
+  opacity: 0.48;
+}
+
+.vertex-button[data-variant="primary"]:disabled {
+  opacity: 1;
+  background: var(--color-primary-100);
+  color: var(--vertex-accent-strong);
+}
+
+.vertex-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--color-white);
+}
+
+.vertex-field:focus-within {
+  border-color: var(--color-primary-400);
+  outline: 2px solid var(--color-primary-400);
+  outline-offset: 1px;
+}
+
+.vertex-field input,
+.vertex-field select {
+  width: 100%;
+  min-width: 0;
+  align-self: stretch;
+  padding-inline: 16px;
+  outline: none;
+  font-size: inherit;
+}
+
+.vertex-search {
+  padding-inline: 12px 6px;
+}
+
+.vertex-search input {
+  padding-inline: 8px;
+}
+
+.vertex-search svg,
+.vertex-select svg {
+  width: 1.5em;
+  height: 1.5em;
+  flex: none;
+  pointer-events: none;
+}
+
+.vertex-search kbd {
+  flex: none;
+  border: 1px solid var(--vertex-border);
+  border-radius: var(--radius-xs);
+  padding: 1px 4px;
+  font: inherit;
+}
+
+.vertex-select select {
+  appearance: none;
+  padding-inline-end: 36px;
+}
+
+.vertex-select svg {
+  position: absolute;
+  right: 12px;
+}
+
+.vertex-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  background: var(--color-primary-100);
+  color: var(--vertex-accent-strong);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.vertex-badge[data-kind="lesson"] {
+  color: #483ba4;
+  background: #efedf8;
+}
+
+.vertex-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.vertex-status:is([data-kind="progress"], [data-kind="playing"]) svg {
+  color: var(--vertex-accent);
+}
+
+.vertex-status[data-kind="completed"] svg {
+  color: #008622;
+}
+
+.vertex-progress {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--color-neutral-700);
+}
+
+.vertex-progress span {
+  white-space: nowrap;
+}
+
+.vertex-progress progress {
+  flex: 1;
+  min-width: 0;
+  appearance: none;
+  height: 6px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #f1edeb;
+  color: var(--vertex-accent);
+}
+
+.vertex-progress progress::-webkit-progress-bar {
+  border-radius: var(--radius-full);
+  background: #f1edeb;
+}
+
+.vertex-progress progress::-webkit-progress-value {
+  border-radius: var(--radius-full);
+  background: var(--vertex-accent);
+}
+
+.vertex-progress progress::-moz-progress-bar {
+  border-radius: var(--radius-full);
+  background: var(--vertex-accent);
+}
+
+.vertex-breadcrumbs,
+.vertex-breadcrumbs li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vertex-breadcrumbs {
+  flex-wrap: wrap;
+}
+
+.vertex-pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vertex-pagination button {
+  display: grid;
+  min-width: 28px;
+  min-height: 28px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-xs);
+  cursor: pointer;
+}
+
+.vertex-pagination button[aria-current="page"] {
+  border-color: var(--color-primary-400);
+  color: var(--vertex-accent-strong);
+}
+
+.vertex-pagination button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.vertex-pagination svg {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.vertex-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 140px;
+  padding: 12px;
+  border: 1px solid var(--vertex-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+}
+
+.vertex-card h3 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.vertex-card p,
+.vertex-card-meta {
+  color: var(--color-neutral-700);
+}
+
+.vertex-card-header {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.vertex-card-header > svg {
+  width: 1.9em;
+  height: 1.9em;
+  flex: none;
+}
+
+.vertex-card-header p {
+  margin-top: 5px;
+}
+
+.vertex-card-meta,
+.vertex-card-meta > :is(span, a) {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.vertex-card-meta {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.vertex-card-meta a {
+  color: var(--vertex-accent-strong);
+}
+
+.vertex-card-meta a:hover,
+.vertex-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.vertex-card-meta svg {
+  flex: none;
+  width: 1.35em;
+  height: 1.35em;
+}
